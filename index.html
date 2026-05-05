@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nisha Jewellers | Durgapur's Premium Gold & Diamond Shop</title>
+    <meta name="description"
+        content="Nisha Jewellers in Durgapur offers premium BIS Hallmarked gold and diamond jewellery since 1985. Visit our City Center store for transparent pricing and lifetime exchange.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Playfair+Display:wght@500..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- GOLD RATE TICKER -->
+    <div class="gold-ticker">
+        📊 Live Gold Rate: 24K — <span id="rate24k" class="rate">₹7,520/g</span> | 22K — <span id="rate22k"
+            class="rate">₹6,890/g</span> | 18K — <span id="rate18k" class="rate">₹5,640/g</span> | Updated: <span
+            id="goldUpdateTime">...</span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Nisha Jewellers Home">
+                <div class="logo-icon">
+                    <img src="assets/images/nisha-jwel.jpeg" alt="Logo">
+                </div>
+                <div>
+                    <span class="logo-text">Nisha Jewellers</span>
+                    <span class="logo-sub">Durgapur • Since 1985</span>
+                </div>
+            </a>
+            <nav class="nav-desktop">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="blogs.html" class="nav-link">Blogs</a>
+                <a href="about.html" class="nav-link">Why Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn-icon" id="cartBtn" aria-label="Cart">
+                    🛒<span class="cart-badge" id="cartBadge" style="display:none">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="index.html" class="active">🏠 Home</a>
+        <a href="shop.html">💍 Shop All</a>
+        <a href="blogs.html">📝 Blogs</a>
+        <a href="about.html">🛡️ Why Trust Us</a>
+        <a href="contact.html">📍 Visit Store</a>
+        <a href="https://wa.me/919876543210" target="_blank">💬 WhatsApp</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg"
+            style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.7)), url('assets/images/hero_nisha_store.png');">
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">✨ Durgapur's Premier Boutique</div>
+            <h1 class="hero-title" style="font-size: clamp(2.5rem, 8vw, 4.5rem); letter-spacing: 2px;">Nisha Jewellers
+            </h1>
+            <p class="hero-subtitle" style="font-size: 1.2rem; color: var(--gold-light);">Crafting Timeless Gold &
+                Diamond Jewellery Since 1985</p>
+            <div class="hero-cta">
+                <a href="shop.html" class="btn btn-primary">Shop Collection</a>
+                <a href="https://wa.me/919876543210" class="btn btn-outline" target="_blank">💬 WhatsApp Inquiry</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED CATEGORIES -->
+    <section class="section">
+        <div class="section-header">
+            <div class="section-label">Browse</div>
+            <h2 class="section-title">Popular Categories</h2>
+        </div>
+        <div class="category-grid">
+            <a href="shop.html#rings" class="category-card"><img src="assets/images/prod_ring.png"
+                    class="category-image" alt="Rings"><span class="category-name">Rings</span></a>
+            <a href="shop.html#necklaces" class="category-card"><img src="assets/images/prod_necklace.png"
+                    class="category-image" alt="Necklaces"><span class="category-name">Necklaces</span></a>
+            <a href="shop.html#earrings" class="category-card"><img src="assets/images/prod_earrings.png"
+                    class="category-image" alt="Earrings"><span class="category-name">Earrings</span></a>
+            <a href="shop.html#bangles" class="category-card"><img src="assets/images/cat_bangles.png"
+                    class="category-image" alt="Bangles"><span class="category-name">Bangles</span></a>
+            <a href="shop.html#diamond" class="category-card"><img src="assets/images/cat_diamond.png"
+                    class="category-image" alt="Diamond"><span class="category-name">Diamond</span></a>
+            <a href="shop.html#bridal" class="category-card"><img src="assets/images/cat_bridal.png"
+                    class="category-image" alt="Bridal"><span class="category-name">Bridal</span></a>
+            <a href="shop.html#chains" class="category-card"><img src="assets/images/cat_chains_pendants.png"
+                    class="category-image" alt="Chains"><span class="category-name">Chains</span></a>
+        </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="trust-section">
+        <div class="section-header">
+            <div class="section-label">Why Choose Us</div>
+            <h2 class="section-title">The Nisha Jewellers Promise</h2>
+        </div>
+        <div class="trust-grid">
+            <div class="trust-item"><span class="trust-icon">🛡️</span>
+                <div class="trust-label">BIS Hallmarked</div>
+                <div class="trust-desc">Guaranteed purity</div>
+            </div>
+            <div class="trust-item"><span class="trust-icon">📋</span>
+                <div class="trust-label">Transparent Pricing</div>
+                <div class="trust-desc">Gold + making + GST</div>
+            </div>
+            <div class="trust-item"><span class="trust-icon">🔄</span>
+                <div class="trust-label">Lifetime Exchange</div>
+                <div class="trust-desc">Full value guaranteed</div>
+            </div>
+            <div class="trust-item"><span class="trust-icon">📍</span>
+                <div class="trust-label">Durgapur Store</div>
+                <div class="trust-desc">Visit us in person</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST BLOGS SECTION -->
+    <section class="section" style="background: #fff;">
+        <div class="section-header">
+            <span class="section-label">Jewellery Insights</span>
+            <h2 class="section-title">Latest from Our Blog</h2>
+            <p class="section-subtitle">Expert advice on gold investment, trends, and care.</p>
+        </div>
+        <div class="blog-grid">
+            <a href="blogs.html" class="blog-card">
+                <img src="assets/images/cat_gold.png" alt="Gold Investment" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-tag">Investment</span>
+                    <h3 class="blog-title">Is 2026 the Best Time to Invest in Gold?</h3>
+                    <p class="blog-excerpt">Analyzing market trends and why gold remains the safest haven for Indian
+                        families.</p>
+                </div>
+            </a>
+            <a href="blogs.html" class="blog-card">
+                <img src="assets/images/prod_bridal_set.png" alt="Bridal Trends" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-tag">Trends</span>
+                    <h3 class="blog-title">Top 5 Bridal Jewellery Trends This Season</h3>
+                    <p class="blog-excerpt">From oversized chokers to minimal temple jewelry, see what's trending.</p>
+                </div>
+            </a>
+            <a href="blogs.html" class="blog-card">
+                <img src="assets/images/prod_diamond_ring.png" alt="Jewelry Care" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-tag">Maintenance</span>
+                    <h3 class="blog-title">How to Keep Your Diamonds Sparkling</h3>
+                    <p class="blog-excerpt">Simple home cleaning tips and professional care advice for your diamonds.
+                    </p>
+                </div>
+            </a>
+        </div>
+        <div style="text-align: center; margin-top: 32px;">
+            <a href="blogs.html" class="btn btn-outline" style="color: var(--red); border-color: var(--red);">View All
+                Blogs</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Nisha Jewellers</h4>
+                <p style="font-size:0.85rem;">Durgapur's trusted gold & diamond jewellery store since 1985. BIS
+                    Hallmarked, transparent pricing, lifetime exchange guarantee.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="categories.html">Categories</a><a
+                    href="about.html">Why Us</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p style="font-size:0.85rem;">📍 City Center, Durgapur - 713216</p>
+                <p style="font-size:0.85rem;">📞 +91 98765 43210</p>
+                <a href="contact.html">📍 View on Map</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 Nisha Jewellers, Durgapur. All rights reserved. | BIS Hallmarked | Est. 1985
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/919876543210?text=Hi%20Nisha%20Jewellers!%20I'm%20interested%20in%20your%20jewellery."
+        class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- CART OVERLAY -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- CART DRAWER -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            🛒 Your Cart (<span id="cartCountDrawer">0</span>)
+            <button style="background:none;border:none;cursor:pointer;font-size:1.2rem;" id="cartCloseBtn">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">Your cart is empty<br>✨ Add some sparkle!</div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">Total: <span id="cartTotal">₹0</span></div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center;"
+                onclick="alert('Proceeding to checkout!')">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

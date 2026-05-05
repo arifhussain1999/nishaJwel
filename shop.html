@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Shop Collection | Nisha Jewellers</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Playfair+Display:wght@500..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- GOLD RATE TICKER -->
+    <div class="gold-ticker">
+        📊 Live Gold Rate: 24K — <span id="rate24k" class="rate">₹0/g</span> | 22K — <span id="rate22k" class="rate">₹0/g</span> | 18K — <span id="rate18k" class="rate">₹0/g</span> | Updated: <span id="goldUpdateTime">...</span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">N</div>
+                <div>
+                    <span class="logo-text">Nisha Jewellers</span>
+                    <span class="logo-sub">Durgapur • Since 1985</span>
+                </div>
+            </a>
+            <nav class="nav-desktop">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link active">Shop</a>
+                <a href="blogs.html" class="nav-link">Blogs</a>
+                <a href="about.html" class="nav-link">Why Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn-icon" id="cartBtn" aria-label="Cart">
+                    🛒<span class="cart-badge" id="cartBadge" style="display:none">0</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="index.html">🏠 Home</a>
+        <a href="shop.html" class="active">💍 Shop All</a>
+        <a href="blogs.html">📖 Blogs</a>
+        <a href="about.html">🛡️ Why Trust Us</a>
+        <a href="contact.html">📍 Visit Store</a>
+    </nav>
+
+    <!-- SHOP SECTION -->
+    <section class="section">
+        <div class="section-header">
+            <div class="section-label">Our Collection</div>
+            <h2 class="section-title">30+ Premium Jewellery Pieces</h2>
+            <p class="section-subtitle">Handpicked designs crafted with love & purity</p>
+        </div>
+        <div class="filter-tabs" id="filterTabs">
+            <button class="filter-tab active" data-filter="all">All</button>
+            <button class="filter-tab" data-filter="rings">Rings</button>
+            <button class="filter-tab" data-filter="necklaces">Necklaces</button>
+            <button class="filter-tab" data-filter="earrings">Earrings</button>
+            <button class="filter-tab" data-filter="bangles">Bangles</button>
+            <button class="filter-tab" data-filter="diamond">Diamond</button>
+            <button class="filter-tab" data-filter="bridal">Bridal</button>
+            <button class="filter-tab" data-filter="chains">Chains</button>
+            <button class="filter-tab" data-filter="pendants">Pendants</button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Nisha Jewellers</h4>
+                <p style="font-size:0.85rem;">Durgapur's trusted gold & diamond jewellery store since 1985.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="categories.html">Categories</a><a href="about.html">Why Us</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p style="font-size:0.85rem;">📍 City Center, Durgapur - 713216</p>
+                <p style="font-size:0.85rem;">📞 +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 Nisha Jewellers, Durgapur.</div>
+    </footer>
+
+    <!-- CART & MODAL (Shared) -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            🛒 Your Cart (<span id="cartCountDrawer">0</span>)
+            <button id="cartCloseBtn">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-total">Total: <span id="cartTotal">₹0</span></div>
+            <button class="btn btn-primary" style="width:100%;">Checkout</button>
+        </div>
+    </div>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+    <div class="toast" id="toast"></div>
+
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

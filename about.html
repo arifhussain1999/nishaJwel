@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Trust Us | Nisha Jewellers</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Playfair+Display:wght@500..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- GOLD RATE TICKER -->
+    <div class="gold-ticker">
+        📊 Live Gold Rate: 24K — <span id="rate24k" class="rate">₹0/g</span> | 22K — <span id="rate22k" class="rate">₹0/g</span> | 18K — <span id="rate18k" class="rate">₹0/g</span> | Updated: <span id="goldUpdateTime">...</span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">N</div>
+                <div>
+                    <span class="logo-text">Nisha Jewellers</span>
+                    <span class="logo-sub">Durgapur • Since 1985</span>
+                </div>
+            </a>
+            <nav class="nav-desktop">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="blogs.html" class="nav-link">Blogs</a>
+                <a href="about.html" class="nav-link active">Why Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn-icon" id="cartBtn">🛒<span class="cart-badge" id="cartBadge" style="display:none">0</span></button>
+                <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="index.html">🏠 Home</a>
+        <a href="shop.html">💍 Shop All</a>
+        <a href="categories.html">📂 Categories</a>
+        <a href="about.html" class="active">🛡️ Why Trust Us</a>
+        <a href="contact.html">📍 Visit Store</a>
+    </nav>
+
+    <!-- ABOUT SECTION -->
+    <section class="section">
+        <div class="section-header">
+            <div class="section-label">Our Story</div>
+            <h2 class="section-title">Heritage of Purity Since 1985</h2>
+            <p class="section-subtitle">Durgapur's most trusted name in gold and diamond jewellery</p>
+        </div>
+        
+        <div style="max-width: 800px; margin: 0 auto; line-height: 1.8; color: #444;">
+            <p>For over nearly four decades, <strong>Nisha Jewellers</strong> has been a cornerstone of trust and elegance in Durgapur. Founded in 1985, our mission has always been simple: to provide our community with the finest craftsmanship and absolute transparency.</p>
+            
+            <h3 style="font-family: var(--font-heading); color: #111; margin: 30px 0 15px;">Our Core Values</h3>
+            <ul style="list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                <li style="background: #fff; padding: 20px; border-radius: 12px; border: 1px solid #eee;">
+                    <h4 style="color: #C8102E; margin-bottom: 8px;">🛡️ 100% BIS Hallmarked</h4>
+                    <p style="font-size: 0.9rem;">Every piece of gold jewellery at Nisha Jewellers carries the BIS Hallmark, guaranteeing its purity and finesse.</p>
+                </li>
+                <li style="background: #fff; padding: 20px; border-radius: 12px; border: 1px solid #eee;">
+                    <h4 style="color: #C8102E; margin-bottom: 8px;">📋 Transparent Pricing</h4>
+                    <p style="font-size: 0.9rem;">We believe in honest business. Our price tags clearly break down gold value, making charges, and taxes.</p>
+                </li>
+                <li style="background: #fff; padding: 20px; border-radius: 12px; border: 1px solid #eee;">
+                    <h4 style="color: #C8102E; margin-bottom: 8px;">🔄 Lifetime Exchange</h4>
+                    <p style="font-size: 0.9rem;">Your investment is safe with us. We offer lifetime exchange and buyback guarantees at prevailing market rates.</p>
+                </li>
+                <li style="background: #fff; padding: 20px; border-radius: 12px; border: 1px solid #eee;">
+                    <h4 style="color: #C8102E; margin-bottom: 8px;">✨ Master Craftsmanship</h4>
+                    <p style="font-size: 0.9rem;">Our designs are a blend of traditional Bengali heritage and modern contemporary aesthetics.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Nisha Jewellers</h4>
+                <p style="font-size:0.85rem;">Durgapur's trusted gold & diamond jewellery store since 1985.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">Why Us</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p style="font-size:0.85rem;">📍 City Center, Durgapur - 713216</p>
+                <p style="font-size:0.85rem;">📞 +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 Nisha Jewellers, Durgapur.</div>
+    </footer>
+
+    <!-- SHARED UI -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer"><div class="cart-header">🛒 Your Cart (<span id="cartCountDrawer">0</span>)<button id="cartCloseBtn">✕</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer" id="cartFooter"><div class="cart-total">Total: <span id="cartTotal">₹0</span></div><button class="btn btn-primary" style="width:100%;">Checkout</button></div></div>
+    <div class="toast" id="toast"></div>
+
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
